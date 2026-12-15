@@ -1,0 +1,5 @@
+<resources>
+    <color name="signup_background">#151123</color>
+    <color name="signup_card_border">#3C3453</color>
+    <color name="signup_success_badge">#362B62</color>
+</resources>

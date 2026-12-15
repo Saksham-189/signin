@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SignupDemo</string>
+    <string name="signup_heading">Create your account</string>
+    <string name="login_heading">Welcome back</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="signup_password_hint">Use 8+ characters with an uppercase letter, a lowercase letter, a number, and a symbol.</string>
+    <string name="signup_action">SIGN UP</string>
+    <string name="login_action">SIGN IN</string>
+    <string name="login_success">Successful Login</string>
+</resources>

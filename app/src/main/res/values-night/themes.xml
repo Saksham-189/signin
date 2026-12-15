@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.SignupDemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#C6BFFF</item>
+        <item name="colorOnPrimary">#251A77</item>
+        <item name="colorSurface">#211C35</item>
+        <item name="colorOnSurface">#F4F0FF</item>
+        <item name="colorOnSurfaceVariant">#C8C1D9</item>
+        <item name="colorOutline">#A29BB7</item>
+        <item name="android:windowBackground">@color/signup_background</item>
+    </style>
+</resources>
